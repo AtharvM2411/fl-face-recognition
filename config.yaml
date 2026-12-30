@@ -1,0 +1,10 @@
+num_clients: 5
+num_identities: 500
+min_imgs_per_id: 20
+img_size: 112
+rounds: 20
+local_epochs: 2
+batch_size: 64
+lr: 0.001
+seed: 42
+secure_agg: false
